@@ -1,4 +1,4 @@
-const API_URL = "https://nova-news-backend-lvst.onrender.com";
+const API_URL = "https://nova-news-ai-backend.onrender.com";
 
 const newsContainer = document.getElementById("news");
 const statusText = document.getElementById("status");
